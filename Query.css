@@ -1,0 +1,49 @@
+@media only screen and (max-width: 600px)
+{
+
+    nav .container-fluid img{
+        display: none;
+    }
+    nav .container-fluid i{
+        display: none;
+    }
+    nav{
+        background-color: black;
+    }
+}
+
+@media only screen and (min-width: 600px)
+{
+    nav .container-fluid img{
+        display: none;
+    }
+    nav .container-fluid i{
+        display: none;
+    }
+}
+
+@media only screen and (min-width: 768px)
+{
+
+}
+
+@media only screen and (min-width: 992px)
+{
+    nav{
+        background-color: white;
+    }
+    .navbar-light .navbar-toggler-icon {
+        background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='black' stroke-width='2' stroke-linecap='round' d='M4 7h22'/%3E%3Cpath stroke='black' stroke-width='2' stroke-linecap='round' d='M4 15h22'/%3E%3Cpath stroke='black' stroke-width='2' stroke-linecap='round' d='M4 23h22'/%3E%3C/svg%3E");
+    }
+    nav .container-fluid img{
+        display: block;
+    }
+    nav .container-fluid i{
+        display: block;
+    }
+}
+
+@media only screen and (min-width: 1200px) 
+{
+
+}
